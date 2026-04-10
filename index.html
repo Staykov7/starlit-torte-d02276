@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="W&T Jobs">
+<meta name="theme-color" content="#080c12">
+
+<!-- SEO Meta Tags -->
+<title>W&T Job Finder - Открий идеалната работа за Work & Travel USA</title>
+<meta name="description" content="Безплатен тест с 15 въпроса, който ще ти помогне да откриеш перфектната Work & Travel позиция в САЩ. Включва калкулатор за заплата.">
+<meta name="keywords" content="Work and Travel, W&T, USA jobs, Bulgarian students, работа в САЩ, бригада, Work and Travel България">
+<meta name="author" content="W&T Job Finder">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://starlit-torte-d02276.netlify.app/">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://starlit-torte-d02276.netlify.app/">
+<meta property="og:title" content="W&T Job Finder - Открий идеалната работа за Work & Travel">
+<meta property="og:description" content="Отговори на 15 въпроса и открий коя Work & Travel позиция е перфектна за теб. Безплатен тест + калкулатор за заплата.">
+<meta property="og:image" content="https://starlit-torte-d02276.netlify.app/og-image.png">
+<meta property="og:locale" content="bg_BG">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="W&T Job Finder - Открий идеалната работа за Work & Travel">
+<meta name="twitter:description" content="Отговори на 15 въпроса и открий коя Work & Travel позиция е перфектна за теб. Безплатен тест + калкулатор за заплата.">
+<meta name="twitter:image" content="https://starlit-torte-d02276.netlify.app/og-image.png">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇺🇸</text></svg>">
+
+<!-- Preconnect for fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Web App Manifest -->
+<link rel="manifest" href="data:application/json,{&quot;name&quot;:&quot;W%26T%20Job%20Finder&quot;,&quot;short_name&quot;:&quot;W%26T%20Jobs&quot;,&quot;display&quot;:&quot;standalone&quot;,&quot;background_color&quot;:&quot;%23080c12&quot;,&quot;theme_color&quot;:&quot;%23080c12&quot;,&quot;start_url&quot;:&quot;.&quot;}">
+
+<!-- Google Analytics placeholder - replace G-XXXXXXXXXX with your Measurement ID -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:#080c12;color:#dce9f5;min-height:100dvh;min-height:100vh;display:flex;flex-direction:column;overscroll-behavior:none}
+:root{--bg:#080c12;--bg2:#0e1520;--card:#111b28;--card2:#172233;--border:#1e2f42;--border2:#26394f;--gold:#f5a623;--gold2:#ffd077;--teal:#2dd4a0;--blue:#4f9eff;--red:#ff5b5b;--text:#dce9f5;--muted:#6b8499;--muted2:#4a6070;--nav-h:68px;--safe-bot:env(safe-area-inset-bottom,0px)}
+.screen{display:none;flex-direction:column;min-height:calc(100dvh - var(--nav-h));padding-bottom:calc(var(--nav-h) + 16px)}
+.screen.active{display:flex}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;height:calc(var(--nav-h) + var(--safe-bot));background:rgba(11,17,26,0.97);backdrop-filter:blur(20px);border-top:1px solid var(--border);display:flex;align-items:flex-start;padding-top:6px;padding-bottom:var(--safe-bot);z-index:100}
+.nav-btn{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 4px;background:none;border:none;cursor:pointer;color:var(--muted);font-family:'Plus Jakarta Sans',sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.3px;transition:color .2s;min-height:44px}
+.nav-btn.active{color:var(--gold)}
+.nav-icon{font-size:1.35rem;line-height:1;transition:transform .2s}
+.nav-btn.active .nav-icon{transform:scale(1.15)}
+.scroll-area{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.scroll-area::-webkit-scrollbar{display:none}
+.page-header{background:var(--bg);padding:56px 20px 20px;text-align:center;background-image:radial-gradient(ellipse 80% 300px at 50% -60px,rgba(79,158,255,.08) 0%,transparent 70%)}
+.flags{font-size:1.6rem;letter-spacing:6px;margin-bottom:10px}
+.page-header h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.8rem,14vw,4.5rem);letter-spacing:3px;line-height:.95;background:linear-gradient(135deg,var(--gold) 0%,var(--gold2) 60%,var(--gold) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.page-header p{color:var(--muted);font-size:.9rem;margin-top:8px;line-height:1.6;padding:0 12px}
+.progress-strip{padding:14px 20px 0;position:sticky;top:0;z-index:10;background:rgba(8,12,18,.95);backdrop-filter:blur(12px)}
+.prog-row{display:flex;justify-content:space-between;font-size:.74rem;color:var(--muted);margin-bottom:8px;font-weight:600}
+.prog-bar{height:3px;background:var(--border);border-radius:2px;overflow:hidden;margin-bottom:14px}
+.prog-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--gold));border-radius:2px;transition:width .45s cubic-bezier(.4,0,.2,1)}
+.q-wrap{padding:20px 20px 0;animation:qIn .3s ease}
+@keyframes qIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+.q-emoji{font-size:2.8rem;margin-bottom:14px;display:block}
+.q-num{font-size:.72rem;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:2px;margin-bottom:8px}
+.q-text{font-size:1.15rem;font-weight:700;line-height:1.5;color:var(--text);margin-bottom:28px}
+.options-list{display:flex;flex-direction:column;gap:12px;padding:0 20px 24px}
+.opt-btn{width:100%;min-height:60px;background:var(--card);border:1.5px solid var(--border);border-radius:16px;padding:16px 18px;cursor:pointer;text-align:left;color:var(--text);font-family:'Plus Jakarta Sans',sans-serif;font-size:.93rem;font-weight:500;transition:all .18s;display:flex;align-items:center;gap:14px;line-height:1.4;-webkit-tap-highlight-color:transparent}
+.opt-btn:active{transform:scale(.98)}
+.opt-btn.sel-A{border-color:var(--blue);background:rgba(79,158,255,.1);color:var(--blue)}
+.opt-btn.sel-B{border-color:var(--teal);background:rgba(45,212,160,.1);color:var(--teal)}
+.opt-btn.sel-C{border-color:var(--gold);background:rgba(245,166,35,.1);color:var(--gold)}
+.opt-badge{width:34px;height:34px;border-radius:10px;border:1.5px solid var(--border2);display:flex;align-items:center;justify-content:center;font-size:1rem;font-weight:800;flex-shrink:0;transition:all .18s;font-family:'Bebas Neue',sans-serif;letter-spacing:1px}
+.opt-btn.sel-A .opt-badge{background:var(--blue);border-color:var(--blue);color:#000}
+.opt-btn.sel-B .opt-badge{background:var(--teal);border-color:var(--teal);color:#000}
+.opt-btn.sel-C .opt-badge{background:var(--gold);border-color:var(--gold);color:#000}
+.next-bar{padding:0 20px 20px}
+.btn-next{width:100%;min-height:56px;background:var(--gold);color:#000;border:none;border-radius:16px;font-family:'Plus Jakarta Sans',sans-serif;font-size:1rem;font-weight:800;cursor:pointer;transition:all .18s;display:none;letter-spacing:.3px}
+.btn-next.visible{display:block}
+.btn-next:active{transform:scale(.97);background:var(--gold2)}
+.result-wrap{padding:20px;display:none;animation:qIn .4s ease}
+.result-wrap.show{display:block}
+.result-badge{text-align:center;padding:9px 16px;background:rgba(45,212,160,.08);border:1px solid rgba(45,212,160,.3);border-radius:10px;font-size:.72rem;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:22px}
+.result-name{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.4rem,10vw,3.8rem);letter-spacing:2px;line-height:1;text-align:center;background:linear-gradient(135deg,var(--gold),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:4px}
+.result-sub{text-align:center;color:var(--muted);font-size:.88rem;font-style:italic;margin-bottom:24px}
+.profile-card{background:linear-gradient(135deg,rgba(79,158,255,.07),rgba(45,212,160,.04));border:1px solid var(--border2);border-radius:18px;padding:18px;margin-bottom:20px}
+.card-label{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--blue);margin-bottom:8px}
+.profile-text{font-size:.91rem;line-height:1.7;color:var(--text)}
+.job-card{background:var(--card);border:1.5px solid var(--border);border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.job-card.top{border-color:rgba(245,166,35,.4);background:rgba(245,166,35,.05)}
+.job-rank{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--border2);width:30px;flex-shrink:0}
+.job-card.top .job-rank{color:var(--gold)}
+.job-info{flex:1}
+.job-title{font-weight:700;font-size:.97rem;margin-bottom:3px}
+.job-card.top .job-title{color:var(--gold)}
+.job-desc{font-size:.78rem;color:var(--muted);line-height:1.45}
+.job-emoji{font-size:1.8rem}
+.section-title{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--muted);margin-bottom:12px}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{padding:6px 14px;border-radius:100px;font-size:.8rem;font-weight:600}
+.chip.muted{border:1px solid var(--border2);color:var(--muted)}
+.chip.red{border:1px solid rgba(255,91,91,.35);color:var(--red)}
+.why-strip{border-left:3px solid var(--gold);padding:14px 16px;background:rgba(245,166,35,.05);border-radius:0 14px 14px 0;font-size:.88rem;line-height:1.7;margin-bottom:20px}
+.why-strip strong{color:var(--gold)}
+.not-card{background:rgba(255,91,91,.05);border:1px solid rgba(255,91,91,.2);border-radius:14px;padding:14px 16px;margin-bottom:22px}
+.not-label{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--red);margin-bottom:10px}
+.english-warn{background:rgba(255,91,91,.07);border:1px solid rgba(255,91,91,.25);border-radius:14px;padding:14px 16px;margin-bottom:20px;font-size:.84rem;color:#f8a0a0;line-height:1.65}
+.btn-calc-go{width:100%;min-height:56px;background:rgba(79,158,255,.12);border:1.5px solid rgba(79,158,255,.35);border-radius:16px;color:var(--blue);font-family:'Plus Jakarta Sans',sans-serif;font-size:.96rem;font-weight:700;cursor:pointer;transition:all .18s;margin-bottom:12px;display:flex;align-items:center;justify-content:center;gap:8px}
+.btn-calc-go:active{transform:scale(.97)}
+.btn-share{width:100%;min-height:52px;background:rgba(45,212,160,.1);border:1.5px solid rgba(45,212,160,.3);border-radius:16px;color:var(--teal);font-family:'Plus Jakarta Sans',sans-serif;font-size:.9rem;font-weight:700;cursor:pointer;transition:all .18s;margin-bottom:12px;display:flex;align-items:center;justify-content:center;gap:8px}
+.btn-share:active{transform:scale(.97)}
+.btn-restart{width:100%;min-height:52px;background:transparent;border:1.5px solid var(--border2);border-radius:16px;color:var(--muted);font-family:'Plus Jakarta Sans',sans-serif;font-size:.9rem;font-weight:600;cursor:pointer;transition:all .18s}
+.btn-restart:active{border-color:var(--text);color:var(--text)}
+.salary-header{padding:56px 20px 20px;text-align:center;background:var(--bg);background-image:radial-gradient(ellipse 70% 200px at 50% -40px,rgba(245,166,35,.07) 0%,transparent 70%)}
+.salary-header h2{font-family:'Bebas Neue',sans-serif;font-size:2.4rem;color:var(--gold);letter-spacing:2px;margin-bottom:4px}
+.salary-header p{color:var(--muted);font-size:.88rem;line-height:1.6}
+.salary-body{padding:20px}
+.field-group{margin-bottom:22px}
+.field-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--muted);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.field-label span{font-size:.85rem;color:var(--gold);font-weight:700;letter-spacing:0;text-transform:none}
+.styled-select{width:100%;min-height:52px;background:var(--card);border:1.5px solid var(--border);border-radius:14px;padding:14px 16px;color:var(--text);font-family:'Plus Jakarta Sans',sans-serif;font-size:.93rem;font-weight:500;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b8499' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:44px}
+.styled-select:focus{outline:none;border-color:var(--blue)}
+.styled-select option{background:#0e1520}
+.slider-wrap{position:relative;padding:8px 0 4px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:4px;background:var(--border);border-radius:2px;outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:26px;height:26px;border-radius:50%;background:var(--gold);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--gold);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--gold);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--gold);cursor:pointer}
+.slider-labels{display:flex;justify-content:space-between;font-size:.7rem;color:var(--muted2);margin-top:6px}
+.btn-calculate{width:100%;min-height:58px;background:var(--gold);color:#000;border:none;border-radius:18px;font-family:'Plus Jakarta Sans',sans-serif;font-size:1rem;font-weight:800;cursor:pointer;transition:all .18s;letter-spacing:.3px;margin-bottom:24px}
+.btn-calculate:active{transform:scale(.97);background:var(--gold2)}
+.money-hero{background:linear-gradient(135deg,rgba(245,166,35,.12),rgba(45,212,160,.07));border:1px solid rgba(245,166,35,.3);border-radius:22px;padding:28px 20px;text-align:center;margin-bottom:18px}
+.money-label-sm{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--muted);margin-bottom:8px}
+.money-big{font-family:'Bebas Neue',sans-serif;font-size:clamp(3.2rem,16vw,5rem);background:linear-gradient(135deg,var(--gold),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;margin-bottom:4px}
+.money-context{color:var(--muted);font-size:.82rem}
+.stats-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.stat-tile{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 14px;text-align:center}
+.stat-tile-label{font-size:.67rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);margin-bottom:6px}
+.stat-tile-val{font-size:1.15rem;font-weight:700}
+.val-gold{color:var(--gold)}.val-teal{color:var(--teal)}.val-blue{color:var(--blue)}.val-red{color:var(--red)}
+.breakdown-card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:18px;margin-bottom:16px}
+.breakdown-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border);font-size:.88rem}
+.breakdown-row:last-child{border-bottom:none;padding-bottom:0}
+.br-label{color:var(--muted)}.br-val{font-weight:700}
+.tip-note{background:rgba(79,158,255,.07);border:1px solid rgba(79,158,255,.2);border-radius:14px;padding:14px 16px;font-size:.83rem;line-height:1.65;color:var(--text)}
+.tip-note strong{color:var(--blue)}
+.calc-result-section{display:none}
+.calc-result-section.show{display:block;animation:qIn .35s ease}
+.divider{height:1px;background:var(--border);margin:8px 0 20px}
+@supports(padding-top:env(safe-area-inset-top)){.page-header,.salary-header{padding-top:max(56px,calc(44px + env(safe-area-inset-top)))}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.fade-up{animation:fadeUp .35s ease forwards}
+.toast{position:fixed;bottom:calc(var(--nav-h) + 20px + var(--safe-bot));left:50%;transform:translateX(-50%) translateY(20px);background:var(--teal);color:#000;padding:12px 24px;border-radius:12px;font-size:.88rem;font-weight:700;opacity:0;transition:all .3s ease;z-index:200;pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- SCREEN 1 - QUIZ -->
+<div class="screen active" id="screen-quiz">
+  <div class="scroll-area" id="quiz-scroll">
+    <div class="page-header" id="quiz-header">
+      <div class="flags" aria-hidden="true">&#x1f1e7;&#x1f1ec; &#x2708;&#xfe0f; &#x1f1fa;&#x1f1f8;</div>
+      <h1>W&T JOB FINDER</h1>
+      <p>Отговори на 15 въпроса и открий идеалната работа за Work & Travel.</p>
+    </div>
+    <div class="progress-strip" id="progress-strip" style="display:none">
+      <div class="prog-row"><span id="prog-text">Въпрос 1 от 15</span><span id="prog-pct">0%</span></div>
+      <div class="prog-bar"><div class="prog-fill" id="prog-fill" style="width:0%"></div></div>
+    </div>
+    <div id="q-area"></div>
+    <div class="options-list" id="options-list"></div>
+    <div class="next-bar"><button class="btn-next" id="btn-next" onclick="nextQ()">Напред &#x2192;</button></div>
+    <div class="result-wrap" id="result-wrap"></div>
+  </div>
+</div>
+
+<!-- SCREEN 2 - SALARY -->
+<div class="screen" id="screen-salary">
+  <div class="scroll-area">
+    <div class="salary-header">
+      <div style="font-size:1.8rem;margin-bottom:8px" aria-hidden="true">&#x1f4b5;</div>
+      <h2>SALARY CALC</h2>
+      <p>Изчисли колко ще изкараш на Work & Travel.</p>
+    </div>
+    <div class="salary-body">
+      <div class="field-group">
+        <div class="field-label">Позиция</div>
+        <select class="styled-select" id="s-job" aria-label="Избери позиция">
+          <option value="server">Server / Waiter</option>
+          <option value="busser">Busser / Food Runner</option>
+          <option value="host">Host / Hostess</option>
+          <option value="linecook">Line Cook</option>
+          <option value="prepcook">Kitchen Prep Cook</option>
+          <option value="housekeeper">Housekeeper</option>
+          <option value="lifeguard">Lifeguard</option>
+          <option value="retail">Retail / Cashier</option>
+          <option value="dishwasher">Dishwasher</option>
+          <option value="amusement">Amusement Park Worker</option>
+          <option value="maintenance">Maintenance Worker</option>
+          <option value="frontdesk">Front Desk / Receptionist</option>
+          <option value="barback">Barback</option>
+        </select>
+      </div>
+      <div class="field-group">
+        <div class="field-label">Щат <span id="state-val">Florida</span></div>
+        <select class="styled-select" id="s-state" aria-label="Избери щат">
+          <option value="florida">Florida</option>
+          <option value="california">California</option>
+          <option value="newyork">New York</option>
+          <option value="colorado">Colorado</option>
+          <option value="alaska">Alaska</option>
+          <option value="massachusetts">Massachusetts</option>
+          <option value="maryland">Maryland</option>
+          <option value="newjersey">New Jersey</option>
+          <option value="newhampshire">New Hampshire</option>
+          <option value="texas">Texas</option>
+          <option value="arizona">Arizona</option>
+          <option value="nevada">Nevada</option>
+          <option value="southcarolina">South Carolina</option>
+          <option value="northcarolina">North Carolina</option>
+          <option value="virginia">Virginia</option>
+          <option value="maine">Maine</option>
+        </select>
+      </div>
+      <div class="field-group">
+        <div class="field-label">Часове / седмица <span id="hours-val">40 ч</span></div>
+        <div class="slider-wrap">
+          <input type="range" id="s-hours" min="20" max="60" value="40" step="1" oninput="updateSlider('hours')" aria-label="Часове на седмица">
+          <div class="slider-labels"><span>20ч</span><span>40ч</span><span>60ч</span></div>
+        </div>
+      </div>
+      <div class="field-group">
+        <div class="field-label">Месеци работа <span id="months-val">4 мес.</span></div>
+        <div class="slider-wrap">
+          <input type="range" id="s-months" min="1" max="5" value="4" step="1" oninput="updateSlider('months')" aria-label="Месеци работа">
+          <div class="slider-labels"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+        </div>
+      </div>
+      <button class="btn-calculate" onclick="calcSalary()">&#x1f9ee; Изчисли приходите</button>
+      <div class="calc-result-section" id="calc-result"></div>
+    </div>
+  </div>
+</div>
+
+<!-- BOTTOM NAV -->
+<nav class="bottom-nav" aria-label="Основна навигация">
+  <button class="nav-btn active" id="nav-quiz" onclick="goScreen('quiz')" aria-label="Тест">
+    <span class="nav-icon" aria-hidden="true">&#x1f3af;</span><span>Тест</span>
+  </button>
+  <button class="nav-btn" id="nav-salary" onclick="goScreen('salary')" aria-label="Калкулатор">
+    <span class="nav-icon" aria-hidden="true">&#x1f4b5;</span><span>Калкулатор</span>
+  </button>
+</nav>
+
+<!-- Toast notification -->
+<div class="toast" id="toast"></div>
+
+<script>
+// NAV
+function goScreen(id){document.querySelectorAll('.screen').forEach(function(s){s.classList.remove('active')});document.querySelectorAll('.nav-btn').forEach(function(b){b.classList.remove('active')});document.getElementById('screen-'+id).classList.add('active');document.getElementById('nav-'+id).classList.add('active');window.scrollTo(0,0)}
+
+// TOAST
+function showToast(msg){var t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},2500)}
+
+// QUIZ DATA
+var Qs=[
+{e:"\u{1f9e0}",t:"Какъв тип работа ти пасва най-много?",o:[{l:"A",v:"Да общувам постоянно с хора"},{l:"B",v:"Да работя спокойно и подредено"},{l:"C",v:"Да съм в движение и активен"}]},
+{e:"\u26a1",t:"Как реагираш, когато стане напрегнато на работа?",o:[{l:"A",v:"Вдига ми адреналина и се справям добре"},{l:"B",v:"Предпочитам да няма излишен стрес"},{l:"C",v:"Няма проблем, ако съм в движение"}]},
+{e:"\u{1f3af}",t:"Каква ти е основната цел за бригадата?",o:[{l:"A",v:"Да изкарам максимално много пари"},{l:"B",v:"Да ми е спокойно и балансирано"},{l:"C",v:"Да натрупам опит и да съм активен"}]},
+{e:"\u{1f5e3}\ufe0f",t:"Как оценяваш английския си?",o:[{l:"A",v:"Много добър \u2013 говоря свободно"},{l:"B",v:"Средно ниво \u2013 справям се"},{l:"C",v:"Основно ниво"}]},
+{e:"\u{1f4aa}",t:"Как се чувстваш относно физически труд?",o:[{l:"A",v:"По-скоро не го предпочитам"},{l:"B",v:"Нямам проблем"},{l:"C",v:"Харесва ми"}]},
+{e:"\u{1f4b5}",t:"Колко са ти важни бакшишите?",o:[{l:"A",v:"Много важни"},{l:"B",v:"Не са важни"},{l:"C",v:"Бонус са, но не са задължителни"}]},
+{e:"\u{1f504}",t:"Как се справяш с повтарящи се задачи?",o:[{l:"A",v:"Бързо ми омръзват"},{l:"B",v:"Нямам проблем"},{l:"C",v:"ОК е, ако има движение"}]},
+{e:"\u{1f4c5}",t:"Какъв график предпочиташ?",o:[{l:"A",v:"Натоварени смени с много хора"},{l:"B",v:"Подреден и предвидим график"},{l:"C",v:"Гъвкав \u2013 мога да се адаптирам"}]},
+{e:"\u{1f91d}",t:"Как се справяш с убеждаване / продаване?",o:[{l:"A",v:"Добър съм и ми харесва"},{l:"B",v:"Справям се, ако се налага"},{l:"C",v:"Не ми е комфортно"}]},
+{e:"\u{1f3e2}",t:"Коя среда ти звучи най-добре?",o:[{l:"A",v:"Ресторант / рецепция / работа с клиенти"},{l:"B",v:"Хотел / магазин / подредена среда"},{l:"C",v:"Кухня / навън / активна среда"}]},
+{e:"\u{1f465}",t:"Колко ти е важен социалният контакт на работа?",o:[{l:"A",v:"Много важен"},{l:"B",v:"Не особено"},{l:"C",v:"Няма значение"}]},
+{e:"\u{1f324}\ufe0f",t:"Би ли работил навън?",o:[{l:"A",v:"Само ако има комуникация с хора"},{l:"B",v:"Не"},{l:"C",v:"Да"}]},
+{e:"\u{1f4cb}",t:"Колко си организиран?",o:[{l:"A",v:"Много \u2013 справям се с много задачи"},{l:"B",v:"Средно"},{l:"C",v:"По-скоро действам на момента"}]},
+{e:"\u{1f525}",t:"Какво те мотивира най-много?",o:[{l:"A",v:"Пари и бакшиши"},{l:"B",v:"Спокойствие и сигурност"},{l:"C",v:"Движение и разнообразие"}]},
+{e:"\u{1f31f}",t:"Кое ти звучи най-добре?",o:[{l:"A",v:"Да обслужвам хора и да говоря постоянно"},{l:"B",v:"Да поддържам ред и организация"},{l:"C",v:"Да готвя или да върша физическа работа"}]}
+];
+
+var RES={
+A:{name:"СОЦИАЛЕН КОМУНИКАТОР",sub:"Роден за работа с хора \u{1f3a4}",profile:"Ти си общителен, енергичен и се справяш отлично в динамична среда с много хора. Адаптираш се бързо и умееш да изградиш контакт с непознати. Точно такива хора правят най-много пари в САЩ.",jobs:[{e:"\u{1f377}",t:"Server / Waiter",d:"Топ позиция за бакшиши \u2013 $80\u2013$200 на ден в добро заведение"},{e:"\u{1f37d}\ufe0f",t:"Busser / Food Runner",d:"Активна работа с tip-share \u2013 перфектен старт в хоспиталити"},{e:"\u{1f3e8}",t:"Host / Hostess",d:"Официалното лице на ресторанта \u2013 нуждае се от силен английски"}],alts:["Front Desk","Sales Associate"],why:"Тези позиции изискват точно онова, в което блестиш \u2013 комуникация, усмивка и умение да управляваш хората около теб. Доходите от бакшиши могат да надминат всяка друга W&T позиция.",not:["Housekeeper","Dishwasher","Laundry Attendant"],calcJob:"server"},
+B:{name:"СТАБИЛЕН ОРГАНИЗАТОР",sub:"Спокойствие и ред са твоята сила \u{1f5c2}\ufe0f",profile:"Ти предпочиташ ясна структура, предвидим график и по-малко социален натиск. Работиш надеждно, организирано и не те стресира монотонността. Работодателите обичат такива хора.",jobs:[{e:"\u{1f6cf}\ufe0f",t:"Housekeeper",d:"Независима работа, ранно приключване, tips per room"},{e:"\u{1f6d2}",t:"Cashier / Retail Worker",d:"Фиксирани смени, ясни задачи, без излишен стрес"},{e:"\u{1f957}",t:"Kitchen Prep",d:"Подредена кухня работа, без rush на линията"}],alts:["Laundry Attendant","Front Desk (при добър английски)"],why:"Тези позиции са идеални за хора, които искат стабилност \u2013 знаеш какво те очаква, имаш контрол върху работния си процес и можеш да разчиташ на фиксирани доходи.",not:["Line Cook","Amusement Park Worker"],calcJob:"housekeeper"},
+C:{name:"АКТИВЕН ИЗПЪЛНИТЕЛ",sub:"Роден за действие и движение \u{1f3c3}",profile:"Ти обичаш да си в движение, да работиш с ръцете си и да усещаш, че вършиш нещо конкретно. Не ти трябва социалното одобрение \u2013 важното е да си активен и заангажиран.",jobs:[{e:"\u{1f52a}",t:"Line Cook",d:"Бързо, динамично, добро заплащане на час \u2013 $15\u2013$22/hr"},{e:"\u{1f3ca}",t:"Lifeguard",d:"Навън, активно, страхотно изживяване \u2013 нужна е сертификация"},{e:"\u{1f3a2}",t:"Amusement Park Worker",d:"Разнообразна работа, много енергия, добра атмосфера"}],alts:["Dishwasher","Maintenance"],why:"Физическата и активна работа е точно там, където си в своята стихия. Не се нуждаеш от силен английски за повечето от тези позиции.",not:["Front Desk","Host/Hostess","Sales Associate"],calcJob:"linecook"},
+AB:{name:"FRONT DESK / РЕЦЕПЦИЯ",sub:"Комуникативен и организиран \u{1f3e8}",profile:"Съчетаваш комуникативност с нуждата от ред и структура. Рецепцията е идеалното място \u2013 говориш с хора, но в контролирана среда.",jobs:[{e:"\u{1f3e8}",t:"Front Desk / Receptionist",d:"Перфектен баланс \u2013 клиентска комуникация + организация"},{e:"\u{1f3ea}",t:"Retail / Sales Associate",d:"Структурирана среда с елементи на продажби"},{e:"\u{1f377}",t:"Server (при добър английски)",d:"Ако английският е силен, тук са най-високите доходи"}],alts:["Concierge","Guest Services"],why:"Съчетанието от социалност и организираност те прави перфектен за хотелската индустрия и retail.",not:["Dishwasher","Laundry Attendant"],calcJob:"frontdesk"},
+AC:{name:"FOOD RUNNER / BARBACK",sub:"Енергичен и социален \u{1f37d}\ufe0f",profile:"Искаш и движение, и контакт с хора. Food runner и barback са точно тази комбинация \u2013 активни позиции с социален елемент и tip-share.",jobs:[{e:"\u{1f3c3}",t:"Food Runner",d:"Бързо движение, tip-share от сървъри, контакт с гости"},{e:"\u{1f378}",t:"Barback",d:"Активна работа зад бара, добър tip-share, нощна смяна"},{e:"\u{1f37d}\ufe0f",t:"Busser",d:"Движение + социална атмосфера на ресторанта"}],alts:["Server (следваща стъпка)","Amusement Park Worker"],why:"Тези позиции те държат в движение, но и сред хора и енергия. Tip-share означава добри доходи.",not:["Housekeeper","Laundry Attendant"],calcJob:"busser"},
+BC:{name:"BACK-OF-HOUSE",sub:"Спокоен и физически \u{1f373}",profile:"Не те вълнува общуването с клиенти, но обичаш да работиш активно и методично. Back-of-house позициите са твоето място.",jobs:[{e:"\u{1f957}",t:"Kitchen Prep",d:"Методична, спокойна кухня работа \u2013 без rush и без клиенти"},{e:"\u{1f6cf}\ufe0f",t:"Housekeeper",d:"Независима работа, сам си, подреден график"},{e:"\u{1f527}",t:"Maintenance Worker",d:"Физически активно, независимо, без социален натиск"}],alts:["Dishwasher","Laundry Attendant"],why:"Тези позиции ти дават именно онова, което искаш \u2013 активна работа без излишен социален стрес.",not:["Server","Host/Hostess","Front Desk"],calcJob:"prepcook"}
+};
+
+// QUIZ STATE
+var qIdx=0,scores={A:0,B:0,C:0},selLetter=null,engLevel=null,quizDone=false;
+
+function renderQ(){
+var q=Qs[qIdx],isFirst=qIdx===0;
+document.getElementById('quiz-header').style.display=isFirst?'':'none';
+document.getElementById('progress-strip').style.display=isFirst?'none':'';
+document.getElementById('result-wrap').classList.remove('show');
+var pct=Math.round((qIdx/Qs.length)*100);
+document.getElementById('prog-fill').style.width=pct+'%';
+document.getElementById('prog-text').textContent='\u0412\u044a\u043f\u0440\u043e\u0441 '+(qIdx+1)+' \u043e\u0442 '+Qs.length;
+document.getElementById('prog-pct').textContent=pct+'%';
+document.getElementById('q-area').innerHTML='<div class="q-wrap"><div class="q-num">\u0412\u044a\u043f\u0440\u043e\u0441 '+(qIdx+1)+' / '+Qs.length+'</div><span class="q-emoji">'+q.e+'</span><div class="q-text">'+q.t+'</div></div>';
+document.getElementById('options-list').innerHTML=q.o.map(function(o,i){return'<button class="opt-btn" onclick="selectOpt('+i+',\''+o.l+'\')"><span class="opt-badge">'+o.l+'</span><span>'+o.v+'</span></button>'}).join('');
+selLetter=null;
+document.getElementById('btn-next').classList.remove('visible');
+document.getElementById('quiz-scroll').scrollTo({top:0,behavior:'smooth'});
+}
+
+function selectOpt(idx,letter){
+document.querySelectorAll('.opt-btn').forEach(function(b){b.className='opt-btn'});
+document.querySelectorAll('.opt-btn')[idx].classList.add('sel-'+letter);
+selLetter=letter;
+document.getElementById('btn-next').classList.add('visible');
+}
+
+function nextQ(){
+if(!selLetter)return;
+if(qIdx===3)engLevel=selLetter;
+scores[selLetter]++;
+if(qIdx<Qs.length-1){qIdx++;renderQ()}else{showResult()}
+}
+
+function getKey(){
+var A=scores.A,B=scores.B,C=scores.C,mx=Math.max(A,B,C);
+if(A===mx&&B===mx)return'AB';if(A===mx&&C===mx)return'AC';if(B===mx&&C===mx)return'BC';
+if(A===mx&&(A-B<=2)&&C<B)return'AB';if(A===mx&&(A-C<=2)&&B<C)return'AC';if(B===mx&&(B-C<=2))return'BC';
+if(A>=B&&A>=C)return'A';if(B>=A&&B>=C)return'B';return'C';
+}
+
+function shareResult(){
+var key=getKey(),r=RES[key];
+var text='\u{1f1fa}\u{1f1f8} W&T Job Finder \u2013 \u041c\u043e\u044f\u0442 \u0440\u0435\u0437\u0443\u043b\u0442\u0430\u0442: '+r.name+'!\n\u0422\u043e\u043f \u043f\u043e\u0437\u0438\u0446\u0438\u044f: '+r.jobs[0].t+'\n\n\u041d\u0430\u043f\u0440\u0430\u0432\u0438 \u0442\u0435\u0441\u0442\u0430 \u0438 \u0442\u0438: '+window.location.href;
+if(navigator.share){navigator.share({title:'W&T Job Finder',text:text}).catch(function(){})}
+else if(navigator.clipboard){navigator.clipboard.writeText(text).then(function(){showToast('\u{2705} \u041a\u043e\u043f\u0438\u0440\u0430\u043d\u043e!')}).catch(function(){showToast('\u274c \u041d\u0435 \u0443\u0441\u043f\u044f')})}
+else{showToast('\u274c \u0411\u0440\u0430\u0443\u0437\u044a\u0440\u044a\u0442 \u043d\u0435 \u043f\u043e\u0434\u0434\u044a\u0440\u0436\u0430 \u0441\u043f\u043e\u0434\u0435\u043b\u044f\u043d\u0435')}
+}
+
+function showResult(){
+quizDone=true;
+document.getElementById('prog-fill').style.width='100%';
+document.getElementById('prog-text').textContent='\u0417\u0430\u0432\u044a\u0440\u0448\u0435\u043d\u043e! \u2705';
+document.getElementById('prog-pct').textContent='100%';
+document.getElementById('q-area').innerHTML='';
+document.getElementById('options-list').innerHTML='';
+document.getElementById('btn-next').style.display='none';
+var key=getKey(),r=RES[key];
+document.getElementById('s-job').value=r.calcJob||'server';
+var engWarn='';
+if(engLevel==='C'){engWarn='<div class="english-warn">\u26a0\ufe0f <strong>\u0412\u0430\u0436\u043d\u043e:</strong> \u0422\u044a\u0439 \u043a\u0430\u0442\u043e \u0430\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u0438\u044f\u0442 \u0442\u0438 \u0435 \u043d\u0430 \u0431\u0430\u0437\u043e\u0432\u043e \u043d\u0438\u0432\u043e, <strong>Server \u0438 Front Desk \u043d\u0435 \u0441\u0435 \u043f\u0440\u0435\u043f\u043e\u0440\u044a\u0447\u0432\u0430\u0442</strong> \u0437\u0430\u0441\u0435\u0433\u0430. \u0424\u043e\u043a\u0443\u0441\u0438\u0440\u0430\u0439 \u0441\u0435 \u0432\u044a\u0440\u0445\u0443 \u043f\u043e\u0437\u0438\u0446\u0438\u0438 \u0441 \u043f\u043e-\u043c\u0430\u043b\u043a\u043e \u0432\u0435\u0440\u0431\u0430\u043b\u043d\u0430 \u043a\u043e\u043c\u0443\u043d\u0438\u043a\u0430\u0446\u0438\u044f!</div>'}
+var rw=document.getElementById('result-wrap');
+rw.innerHTML='<div class="result-badge">\u2705 \u0422\u0432\u043e\u044f\u0442 \u0440\u0435\u0437\u0443\u043b\u0442\u0430\u0442 \u0435 \u0433\u043e\u0442\u043e\u0432</div><div class="result-name">'+r.name+'</div><div class="result-sub">'+r.sub+'</div>'+engWarn+'<div class="profile-card"><div class="card-label">\u{1f464} \u0422\u0432\u043e\u044f\u0442 \u043f\u0440\u043e\u0444\u0438\u043b</div><div class="profile-text">'+r.profile+'</div></div><div class="section-title" style="margin-bottom:12px">\u{1f3c6} \u0422\u043e\u043f 3 \u043f\u043e\u0437\u0438\u0446\u0438\u0438 \u0437\u0430 \u0442\u0435\u0431</div>'+r.jobs.map(function(j,i){return'<div class="job-card '+(i===0?'top':'')+'"><div class="job-rank">'+['01','02','03'][i]+'</div><div class="job-info"><div class="job-title">'+j.t+'</div><div class="job-desc">'+j.d+'</div></div><div class="job-emoji">'+j.e+'</div></div>'}).join('')+'<div style="height:12px"></div>'+(r.alts.length?'<div class="section-title">\u{1f4a1} \u041c\u043e\u0436\u0435\u0448 \u0434\u0430 \u043f\u0440\u043e\u0431\u0432\u0430\u0448 \u0438</div><div class="chip-row">'+r.alts.map(function(a){return'<span class="chip muted">'+a+'</span>'}).join('')+'</div>':'')+'<div class="why-strip"><strong>\u0417\u0430\u0449\u043e \u0442\u0435\u0437\u0438 \u0440\u0430\u0431\u043e\u0442\u0438 \u0441\u0430 \u0437\u0430 \u0442\u0435\u0431 \u2192</strong><br><br>'+r.why+'</div><div class="not-card"><div class="not-label">\u274c \u041d\u0435 \u0441\u0430 \u0437\u0430 \u0442\u0435\u0431</div><div class="chip-row">'+r.not.map(function(n){return'<span class="chip red">'+n+'</span>'}).join('')+'</div></div><button class="btn-share" onclick="shareResult()">\u{1f4e4} \u0421\u043f\u043e\u0434\u0435\u043b\u0438 \u0440\u0435\u0437\u0443\u043b\u0442\u0430\u0442\u0430</button><button class="btn-calc-go" onclick="goScreen(\'salary\')">\u{1f4b5} \u0418\u0437\u0447\u0438\u0441\u043b\u0438 \u043a\u043e\u043b\u043a\u043e \u0449\u0435 \u0438\u0437\u043a\u0430\u0440\u0430\u0448</button><div style="height:8px"></div><button class="btn-restart" onclick="restartQuiz()">\u21a9 \u041d\u0430\u043f\u0440\u0430\u0432\u0438 \u0442\u0435\u0441\u0442\u0430 \u043e\u0442\u043d\u043e\u0432\u043e</button><div style="height:8px"></div>';
+rw.classList.add('show');
+document.getElementById('quiz-scroll').scrollTo({top:0,behavior:'smooth'});
+}
+
+function restartQuiz(){
+qIdx=0;scores={A:0,B:0,C:0};selLetter=null;engLevel=null;quizDone=false;
+document.getElementById('btn-next').style.display='';
+document.getElementById('result-wrap').classList.remove('show');
+document.getElementById('progress-strip').style.display='none';
+renderQ();
+}
+
+// SALARY CALCULATOR
+var JOBS={
+server:{n:"Server / Waiter",w:[12,18],tMin:60,tMax:200},
+busser:{n:"Busser / Food Runner",w:[12,15],tMin:25,tMax:80},
+host:{n:"Host / Hostess",w:[13,17],tMin:10,tMax:40},
+linecook:{n:"Line Cook",w:[16,22],tMin:0,tMax:0},
+prepcook:{n:"Kitchen Prep Cook",w:[13,17],tMin:0,tMax:0},
+housekeeper:{n:"Housekeeper",w:[13,16],tMin:5,tMax:20},
+lifeguard:{n:"Lifeguard",w:[14,18],tMin:0,tMax:0},
+retail:{n:"Retail / Cashier",w:[13,16],tMin:0,tMax:0},
+dishwasher:{n:"Dishwasher",w:[12,15],tMin:0,tMax:5},
+amusement:{n:"Amusement Park",w:[13,16],tMin:0,tMax:0},
+maintenance:{n:"Maintenance",w:[14,18],tMin:0,tMax:0},
+frontdesk:{n:"Front Desk",w:[14,18],tMin:0,tMax:15},
+barback:{n:"Barback",w:[12,16],tMin:30,tMax:90}
+};
+var STATE_MULT={florida:1,california:1.18,newyork:1.2,colorado:1.08,alaska:1.15,massachusetts:1.15,maryland:1.1,newjersey:1.14,newhampshire:.98,texas:.97,arizona:1,nevada:1.05,southcarolina:.95,northcarolina:.97,virginia:1.05,maine:1};
+var STATE_NAMES={florida:"Florida",california:"California",newyork:"New York",colorado:"Colorado",alaska:"Alaska",massachusetts:"Massachusetts",maryland:"Maryland",newjersey:"New Jersey",newhampshire:"New Hampshire",texas:"Texas",arizona:"Arizona",nevada:"Nevada",southcarolina:"South Carolina",northcarolina:"North Carolina",virginia:"Virginia",maine:"Maine"};
+
+function updateSlider(type){if(type==='hours'){document.getElementById('hours-val').textContent=document.getElementById('s-hours').value+' \u0447'}else{document.getElementById('months-val').textContent=document.getElementById('s-months').value+' \u043c\u0435\u0441.'}}
+
+document.getElementById('s-state').addEventListener('change',function(){document.getElementById('state-val').textContent=STATE_NAMES[this.value]||this.value});
+
+function fmt(n){return'$'+Math.round(n).toLocaleString('en-US')}
+
+function calcSalary(){
+var jobKey=document.getElementById('s-job').value,stateKey=document.getElementById('s-state').value,hours=parseInt(document.getElementById('s-hours').value),months=parseInt(document.getElementById('s-months').value);
+var j=JOBS[jobKey],mult=STATE_MULT[stateKey]||1,weeks=months*4.33,shiftsPerWeek=hours/8;
+var wageAvg=((j.w[0]+j.w[1])/2)*mult,totalWage=wageAvg*hours*weeks,tipAvg=(j.tMin+j.tMax)/2,totalTips=tipAvg*shiftsPerWeek*weeks,gross=totalWage+totalTips,tax=gross*.18,net=gross-tax,perMonth=net/months;
+var hasTips=j.tMax>0;
+var el=document.getElementById('calc-result');
+el.innerHTML='<div class="money-hero fade-up"><div class="money-label-sm">\u041e\u0447\u0430\u043a\u0432\u0430\u043d \u043d\u0435\u0442\u0435\u043d \u0434\u043e\u0445\u043e\u0434 \u00b7 '+months+' \u043c\u0435\u0441\u0435\u0446\u0430 \u00b7 '+STATE_NAMES[stateKey]+'</div><div class="money-big">'+fmt(net)+'</div><div class="money-context">'+j.n+' \u00b7 '+hours+'\u0447/\u0441\u0435\u0434\u043c\u0438\u0446\u0430</div></div><div class="stats-row fade-up"><div class="stat-tile"><div class="stat-tile-label">\u0411\u0440\u0443\u0442\u043d\u043e</div><div class="stat-tile-val val-gold">'+fmt(gross)+'</div></div><div class="stat-tile"><div class="stat-tile-label">\u041d\u0435\u0442\u043d\u043e</div><div class="stat-tile-val val-teal">'+fmt(net)+'</div></div><div class="stat-tile"><div class="stat-tile-label">\u041d\u0430 \u043c\u0435\u0441\u0435\u0446</div><div class="stat-tile-val val-blue">'+fmt(perMonth)+'</div></div><div class="stat-tile"><div class="stat-tile-label">\u041d\u0430 \u0447\u0430\u0441</div><div class="stat-tile-val">'+fmt(wageAvg)+'</div></div></div><div class="breakdown-card fade-up"><div class="section-title" style="margin-bottom:14px">\u{1f4ca} \u0420\u0430\u0437\u0431\u0438\u0432\u043a\u0430</div><div class="breakdown-row"><span class="br-label">\u0417\u0430\u043f\u043b\u0430\u0442\u0430 ('+fmt(wageAvg)+'/\u0447 \u00d7 '+hours+'\u0447 \u00d7 '+Math.round(weeks)+' \u0441\u0435\u0434\u043c.)</span><span class="br-val">'+fmt(totalWage)+'</span></div><div class="breakdown-row"><span class="br-label">\u0411\u0430\u043a\u0448\u0438\u0448\u0438 '+(hasTips?'(tip-share/direct)':'(\u0431\u0435\u0437 \u0431\u0430\u043a\u0448\u0438\u0448\u0438)')+'</span><span class="br-val" style="color:var(--teal)">'+fmt(totalTips)+'</span></div><div class="breakdown-row"><span class="br-label">\u0414\u0430\u043d\u044a\u0446\u0438 (~18%)</span><span class="br-val val-red">-'+fmt(tax)+'</span></div><div class="breakdown-row"><span class="br-label"><strong>\u041d\u0435\u0442\u043d\u043e</strong></span><span class="br-val val-gold"><strong>'+fmt(net)+'</strong></span></div></div><div class="tip-note fade-up">\u{1f4a1} <strong>\u0417\u043d\u0430\u0435\u0448 \u043b\u0438?</strong> \u041c\u043d\u043e\u0433\u043e \u0441\u0442\u0443\u0434\u0435\u043d\u0442\u0438 \u043f\u043e\u043b\u0443\u0447\u0430\u0432\u0430\u0442 <strong>$200\u2013$800 \u043e\u0431\u0440\u0430\u0442\u043d\u043e</strong> \u043e\u0442 \u0434\u0430\u043d\u044a\u0447\u043d\u0430\u0442\u0430 \u0441\u043b\u0443\u0436\u0431\u0430 \u0441\u043b\u0435\u0434 \u043f\u043e\u0434\u0430\u0432\u0430\u043d\u0435 \u043d\u0430 \u0434\u0435\u043a\u043b\u0430\u0440\u0430\u0446\u0438\u044f (tax return). \u041f\u0430\u0437\u0435\u0442\u0435 \u0432\u0441\u0438\u0447\u043a\u0438 documents!</div><div style="height:10px"></div>';
+el.classList.add('show');
+el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+// INIT
+renderQ();
+</script>
+</body>
+</html>
